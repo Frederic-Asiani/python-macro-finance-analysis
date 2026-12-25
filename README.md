@@ -71,3 +71,9 @@ International Monetary Fund (IMF), [World Economic Outlook (October 2026), DataM
 
 ---
 **Freddy Asiani — Data Analytics Studio 2027** · [Portfolio](https://frederic-asiani.github.io/) · [LinkedIn](https://www.linkedin.com/in/freddy-asiani/)
+
+## Contrôle qualité & périmètre / Quality review
+
+Étude de démonstration élaborée avec assistance technique. Les résultats de l’instantané WEO ont été reproduits ; aucune approbation du FMI ni mission client n’est revendiquée. Le notebook doit être exécuté avec le projet complet.
+
+[Contrôles réalisés, limites et améliorations](https://frederic-asiani.github.io/projets/09-python-macro-finance/#qualite).
