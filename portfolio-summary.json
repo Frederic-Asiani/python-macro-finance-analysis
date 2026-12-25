@@ -1,0 +1,55 @@
+{
+  "title_fr": "Finance publique et inflation : RDC et trois comparateurs africains",
+  "title_en": "Public finance and inflation: DRC and three African peers",
+  "summary_fr": "Étude Python des trajectoires de dette, de solde public et d’inflation (2015–2024), fondée sur 120 valeurs officielles du FMI. Validation automatisée, calculs reproductibles et visualisations comparatives.",
+  "summary_en": "Python case study of debt, fiscal balance and inflation trajectories (2015–2024), based on 120 official IMF observations. Automated validation, reproducible calculations and visual comparisons.",
+  "kpis": [
+    {
+      "label_fr": "Dette/PIB RDC 2024",
+      "label_en": "DRC debt/GDP 2024",
+      "value": "17.3%"
+    },
+    {
+      "label_fr": "Solde/PIB RDC 2024",
+      "label_en": "DRC fiscal balance/GDP 2024",
+      "value": "−1.7%"
+    },
+    {
+      "label_fr": "Inflation RDC 2024",
+      "label_en": "DRC inflation 2024",
+      "value": "17.7%"
+    },
+    {
+      "label_fr": "Valeurs contrôlées",
+      "label_en": "Validated indicator cells",
+      "value": "120"
+    }
+  ],
+  "insights_fr": "La dette/PIB a augmenté de 7,1 points depuis 2015 et l’inflation s’est repliée de 2,2 points entre 2023 et 2024. Une dette relativement faible ne garantit pas la stabilité macroéconomique.",
+  "insights_en": "Debt/GDP rose 7.1 points since 2015 and inflation eased 2.2 points from 2023 to 2024. Relatively low debt alone does not establish macroeconomic stability.",
+  "limitations_fr": "Valeurs historiques WEO parfois estimées et révisables; 3 comparateurs choisis, non représentatifs; analyse descriptive sans inférence causale.",
+  "limitations_en": "Historical WEO values may include estimates and revisions; three selected comparators are not representative; descriptive, non-causal analysis.",
+  "data_source": "World Economic Outlook (October 2026)",
+  "source_url": "https://www.imf.org/external/datamapper/datasets/WEO",
+  "retrieved_utc": "2026-12-25T08:01:08+00:00",
+  "data_file": "data/weo_2015_2024.csv",
+  "files": [
+    "README.md",
+    "analysis.py",
+    "extract.py",
+    "requirements.txt",
+    "results.json",
+    "fiscal-analysis.ipynb",
+    "figures/fiscal-trends.png",
+    "figures/fiscal-trends.svg",
+    "figures/fiscal-2024-comparison.png",
+    "figures/fiscal-2024-comparison.svg",
+    "data/weo_2015_2024.csv",
+    "data/sources.json",
+    "analysis_data.csv",
+    "comparison_2024.csv",
+    "test_analysis.py",
+    "QA.md"
+  ],
+  "preview": "figures/fiscal-trends.png"
+}
