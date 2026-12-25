@@ -1,5 +1,9 @@
+![Finance publique & inflation — Freddy Asiani](docs/banner.svg)
+
 # Finance publique & inflation | Public finance & inflation
 ### RDC · Kenya · Rwanda · Zambia | 2015–2024
+
+[Profil GitHub](https://github.com/Frederic-Asiani) · [Travaux sélectionnés](https://frederic-asiani.github.io/index.html#selection) · [Étude détaillée](https://frederic-asiani.github.io/projets/09-python-macro-finance/)
 
 ![Trajectoires fiscales et inflation](figures/fiscal-trends.png)
 
